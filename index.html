@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>开心消消乐</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>🎮 开心消消乐</h1>
+            <div class="game-info">
+                <div class="info-item">
+                    <span class="label">分数:</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">关卡:</span>
+                    <span id="level">1</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">目标:</span>
+                    <span id="target">1000</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">移动次数:</span>
+                    <span id="moves">30</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="game-board-container">
+            <div id="gameBoard" class="game-board"></div>
+        </div>
+        
+        <div class="game-controls">
+            <button id="newGameBtn" class="btn btn-primary">新游戏</button>
+            <button id="hintBtn" class="btn btn-secondary">提示</button>
+            <button id="shuffleBtn" class="btn btn-secondary">洗牌</button>
+        </div>
+        
+        <div id="gameOverModal" class="modal">
+            <div class="modal-content">
+                <h2 id="gameOverTitle">游戏结束</h2>
+                <p id="gameOverMessage"></p>
+                <div class="final-score">
+                    <p>最终分数: <span id="finalScore">0</span></p>
+                </div>
+                <button id="restartBtn" class="btn btn-primary">重新开始</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
+
